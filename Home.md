@@ -9,9 +9,4 @@ For less confusion, each sub-window if you will, is called a "frame".  and a mai
 *  Its simple API and ready-made design means you can get a basic GUI up and running quickly.
 *  Handles the details of running multi-window UIs in pygame, so you can spend more time making your game fun, or your application useful.
       
-### Strazoloid in action:
-*  Zoxenpher - A python/pygame gopherspace client. - [wiki](https://github.com/ThomasTheSpaceFox/Zoxenpher/wiki) - [github](https://github.com/ThomasTheSpaceFox/Zoxenpher)
-
-### FAQ:
-Q: What is Strazoloid?           
-A: Strazoloid is a windowing framework for pygame that allows a pygame window to emulate multiple windows within it.
+See [[Strazoloid in Action|Strazoloid-in-action]]
