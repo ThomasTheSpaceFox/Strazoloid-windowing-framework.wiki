@@ -9,5 +9,6 @@ See [[Strazoloid in Action|Strazoloid-in-action]] for a list of pygame apps that
 *  easy to manage status flag system makes it easy to catch what events you need, and ignore what you don't.
 *  Its simple API and ready-made design means you can get a basic GUI up and running quickly.
 *  Handles the details of running multi-window UIs in pygame, so you can spend more time making your game fun, or your application useful.
-      
+*  Provides background tasks in the form of 'ghost' tasks. These follow the same function-call-based API as frames and the desktop. They also get all mouse click and keyboard events. Useful for things that require being in sync with the rest of the application.
+*  The desktop class uses the same API as the frames, with only minor differences.
 
